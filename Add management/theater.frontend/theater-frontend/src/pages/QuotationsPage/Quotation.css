@@ -1,0 +1,72 @@
+/* Quotation.css */
+
+.quotations-container {
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    margin: 20px auto;
+    max-width: 1000px;
+}
+
+.quotations-title {
+    color: #333;
+    margin-bottom: 20px;
+    font-size: 24px;
+}
+
+/* Table styling */
+.quotations-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+    border: 1px solid #ddd;
+}
+
+.quotations-table th, 
+.quotations-table td {
+    padding: 12px 15px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+.quotations-table th {
+    background-color: #f4f4f9;
+    font-weight: bold;
+    color: #555;
+    text-transform: uppercase;
+    font-size: 14px;
+}
+
+/* Striped rows */
+.quotations-table tbody tr:nth-child(even) {
+    background-color: #fafafa;
+}
+
+.quotations-table tbody tr:hover {
+    background-color: #f1f1f1;
+}
+
+/* Status Labels */
+.status-label {
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+    color: white;
+    display: inline-block;
+    text-align: center;
+    min-width: 75px;
+}
+
+.status-pending {
+    background-color: orange;
+}
+
+.status-approved {
+    background-color: #28a745; /* Bootstrap success green */
+}
+
+.status-rejected {
+    background-color: #dc3545; /* Bootstrap danger red */
+}
